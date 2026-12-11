@@ -4,7 +4,7 @@ Copy this template to `lab5/README.md` in your own course repository. Follow [th
 
 - Student name/ID: SOK VIREAK / e20231270
 - Ubuntu username and environment: gic-sok-vireak on i4gic-os (Ubuntu Linux)
-- My values (`oslab values lab5`): id_a = <from oslab values lab5>, id_b = <from oslab values lab5>, steps_a = <from oslab values lab5>, steps_b = <from oslab values lab5>
+- My values (`oslab values lab5`): id_a = 4, id_b = 7, steps_a = 5, steps_b = 5
 - Files: `two_workers.c`, `evidence/normal.txt`, `evidence/changed.txt`
 
 ## What I Did
